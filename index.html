@@ -471,31 +471,14 @@
         <!-- Import guide -->
         <div>
           <h3 class="text-white font-semibold mb-2">📥 Importing into MingMing (PWA)</h3>
-          <p class="mb-2">Unlike the desktop/Android versions, the PWA cannot import ZIP files directly. You need to:</p>
+          <p class="mb-2">The PWA supports direct <strong class="text-gray-300">BYO database import</strong> into browser storage (no server upload).</p>
           <ol class="list-decimal list-inside space-y-2 text-gray-400 mb-3">
-            <li><strong class="text-gray-300">Download</strong> resource ZIPs from the <a href="https://t.me/mingming_khan" class="text-accent hover:underline">Telegram group</a>.</li>
-            <li><strong class="text-gray-300">Extract</strong> them on your device to get the Qbank folders.</li>
-            <li><strong class="text-gray-300">Organize</strong> all Qbank folders into a single parent folder.</li>
+            <li><strong class="text-gray-300">Get a database ZIP</strong> (or a <code class="bg-gray-800 px-1 rounded text-xs">.db/.sqlite/.sqlite3</code> file) you have the right to use.</li>
+            <li>Open MingMing PWA → <strong class="text-gray-300">User Settings</strong> → <strong class="text-gray-300">Import Database</strong>.</li>
+            <li>Select the ZIP/DB file. Wait for the import progress to finish.</li>
+            <li>Your resource appears in Qbanks/Libraries/Flashcards after refresh.</li>
           </ol>
-          <p class="mb-2">The folder structure should look like this:</p>
-          <code class="block bg-gray-800/80 px-4 py-3 rounded-lg mb-3 text-xs font-mono leading-relaxed">
-<span class="text-gray-400">┌─ You choose this folder in MingMing ─┐</span>
-<span class="text-accent">My Qbanks/</span>                         <span class="text-gray-500">← parent folder</span>
-├── <span class="text-green-400">uworld-step1-2025/</span>
-│   ├── database.sqlite
-│   ├── meta.json
-│   └── ...
-├── <span class="text-green-400">passmedicine-mrcp/</span>
-│   ├── database.sqlite
-│   ├── meta.json
-│   └── ...
-├── <span class="text-green-400">nbme-medicine-form10/</span>
-│   ├── database.sqlite
-│   ├── meta.json
-│   └── ...
-└── ...
-          </code>
-          <p class="text-gray-400">Open MingMing, tap <strong class="text-gray-300">Import</strong>, and select the parent folder (<span class="text-accent">My Qbanks/</span>). MingMing will discover all Qbank subfolders inside.</p>
+          <p class="text-gray-400 text-xs">Data is stored in browser-managed storage (OPFS/IndexedDB). Keep an <strong class="text-gray-300">Export</strong> backup — browser storage can be evicted under storage pressure or if site data is cleared.</p>
         </div>
 
         <!-- Install guide -->

@@ -81,9 +81,9 @@ Go to [**Releases**](https://github.com/Grung-khan/MingMing-releases/releases) t
 | 🤖 **Android** | `MingMing-X.Y.Z.apk` | Enable "Install from unknown sources" if needed |
 | 🐧 **Linux (Debian/Ubuntu)** | `MingMing_X.Y.Z_amd64.deb` | `sudo dpkg -i MingMing_X.Y.Z_amd64.deb` |
 | 🐧 **Linux (Fedora/RHEL/openSUSE)** | `MingMing-X.Y.Z-1.x86_64.rpm` | `sudo rpm -i MingMing-X.Y.Z-1.x86_64.rpm` (or `sudo dnf install ./MingMing-X.Y.Z-1.x86_64.rpm`) |
-| 🌐 **PWA (abandoned)** | [PWA link](https://grung-khan.github.io/MingMing-pwa/) | **No longer maintained.** The web/PWA build is abandoned; native apps above are the supported installs. The old installable PWA may still work in a browser (Add to Home Screen) but will not receive fixes or updates. |
+| 🌐 **PWA (iOS / iPadOS / macOS / any browser)** | [Open PWA](https://grung-khan.github.io/MingMing-pwa/) | Installable web app. On iOS/iPadOS: Safari → Share → **Add to Home Screen**. On desktop Chrome/Edge: install icon. No native iOS/macOS app required. |
 
-> **PWA status:** abandoned / not maintained. Prefer the native Windows, Android, or Linux builds. There is no native iOS/macOS build.
+> **PWA:** runs in browser with local browser storage (BYO DB import). Best on modern browsers (Safari 16.4+, current Chrome/Edge/Firefox). For large DBs, native desktop apps are recommended.
 
 ## How to Use
 
@@ -95,7 +95,7 @@ https://github.com/user-attachments/assets/907f9b20-f454-4a28-9bff-c939d8ebbc78
 - 🤖 **Android:** Open the `.apk` file. If prompted, enable "Install from unknown sources" in your device settings.
 - 🐧 **Linux (Debian/Ubuntu):** `sudo dpkg -i MingMing_X.Y.Z_amd64.deb`
 - 🐧 **Linux (Fedora/RHEL/openSUSE):** `sudo rpm -i MingMing-X.Y.Z-1.x86_64.rpm` (or `sudo dnf install ./MingMing-X.Y.Z-1.x86_64.rpm`)
-- 🌐 **PWA (abandoned):** open the [PWA link](https://grung-khan.github.io/MingMing-pwa/) in a browser and install if desired; **not maintained** and not recommended over native builds. No native iOS/macOS app is provided.
+- 🌐 **PWA (iOS/iPadOS/macOS/Browser):** open [MingMing PWA](https://grung-khan.github.io/MingMing-pwa/). On iOS/iPadOS use Safari → Share → **Add to Home Screen**. On desktop Chrome/Edge use the install icon. Then import your database ZIP from within the app (stored in browser storage).
 
 ### Step 2: Import Resources (Qbanks/Libraries/Flashcards)
 
@@ -135,9 +135,9 @@ The `Android/data/` folder cannot be accessed directly on most phones. You'll ne
 4. Paste unzipped resource folders into this directory, or delete ones you no longer need.
 5. Open MingMing and tap **"Refresh Databases"** in User Settings.
 
-**PWA (abandoned):**
+**PWA (Browser / iOS / iPadOS / macOS):**
 
-The web/PWA build is no longer maintained. If you still have it installed, it stores data in browser-managed storage — use **Export / Import** (User Settings) to back up or move data. Prefer the native apps for ongoing use.
+Databases you import are stored in browser-managed storage (OPFS/IndexedDB). Use **Export / Import** (User Settings) to back up or move data. Browser storage can be evicted under storage pressure — keep backups of important progress.
 
 ## Manifest.json and icon.png
 
