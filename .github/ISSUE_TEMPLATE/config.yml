@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community chat
+    url: https://t.me/mingming_khan
+    about: Ask usage questions and discuss the app.
+  - name: User documentation
+    url: https://github.com/Grung-khan/MingMing-releases#readme
+    about: Install, import databases and read the schema docs.

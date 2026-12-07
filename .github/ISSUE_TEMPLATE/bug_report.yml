@@ -1,0 +1,124 @@
+name: Bug report
+description: Report something that does not work in the app
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Every required field below is needed to investigate -
+        reports without a version and platform usually cannot be reproduced.
+        Questions about installing or using the app belong in the
+        [releases repo](https://github.com/Grung-khan/MingMing-releases) or the
+        [Telegram group](https://t.me/mingming_khan).
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This is a bug report, not a question about installing or using the app.
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: MingMing version
+      description: Shown in Settings → About App, or in the release file name / tag.
+      placeholder: "0.14.15"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - Linux (deb)
+        - Linux (rpm)
+        - Android
+        - PWA / browser (iOS, iPadOS, macOS, other)
+    validations:
+      required: true
+
+  - type: input
+    id: os-device
+    attributes:
+      label: OS / device
+      description: Operating system and, for Android or PWA, the device or browser.
+      placeholder: "Windows 11 23H2 / Ubuntu 24.04 / Pixel 8 (Android 15) / iPhone 15 Safari 18"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Qbanks - quiz session
+        - Qbanks - bank dashboard, filters or analytics
+        - Libraries - article reader
+        - Libraries - Lexi or VisualDX
+        - Flashcards
+        - Settings / Preferences
+        - Import or database management
+        - Startup or update check
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: resource
+    attributes:
+      label: Resource name (if relevant)
+      description: The qbank, library or flashcard deck you were using, if the bug is tied to one.
+      placeholder: "e.g. UWorld Step 2, eTG, my deck"
+    validations:
+      required: false
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug, including any error message.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps so someone else can reproduce it.
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots or recording
+      description: Paste console output or drag in images/video. Logs help a lot.
+      placeholder: "Paste logs here, or drag images/video into this box."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed personal information from the logs and screenshots.
+          required: true
