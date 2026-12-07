@@ -238,6 +238,6 @@ The schema documentation is split by resource format / adapter. Pick the one you
 
 MingMing is free software. It does not ship with, distribute, or provide access to any third-party copyrighted qbank content. All database files must be obtained and used in compliance with applicable laws and the terms of their respective owners. MingMing does not grant any rights to use third-party content.
 
-The use of trademarked names (uWorld, Amboss, NBME, USMLE-Rx, Mehlman, etc.) is solely to describe format compatibility and does not imply affiliation, endorsement, or association with any qbank provider.
+The use of trademarked names (uWorld, Amboss, NBME, USMLE-Rx, Mehlman, etc.) describes the interface style a screen resembles, or names internal functions in the code. It does not imply affiliation, endorsement, or association with any qbank provider, nor compatibility with their database formats: MingMing defines its own schema, and imported resources must follow it. Names may be changed if a rights holder requires it.
 
 You are solely responsible for ensuring that any databases you import were obtained legally and that your use of them complies with applicable terms of service and copyright law.
