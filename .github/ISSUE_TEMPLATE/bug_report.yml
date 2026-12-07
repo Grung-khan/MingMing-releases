@@ -73,9 +73,9 @@ body:
   - type: input
     id: resource
     attributes:
-      label: Resource name (if relevant)
-      description: The qbank, library or flashcard deck you were using, if the bug is tied to one.
-      placeholder: "e.g. UWorld Step 2, eTG, my deck"
+      label: Resource name or link (if relevant)
+      description: The qbank, library or flashcard deck you were using, or a direct link to where you obtained it (Google Drive, Internet Archive, ...). Do not upload the database itself.
+      placeholder: "Resource name, or a link such as https://archive.org/details/..."
     validations:
       required: false
 
