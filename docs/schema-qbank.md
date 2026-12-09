@@ -70,6 +70,16 @@ local-databases/
 | `name` | TEXT | Body system name |
 | `count` | INTEGER | Optional question count |
 
+**Naming systems and subsystems.** `name` is the only place the hierarchy lives;
+there is no parent column. The app treats a name of the form `Main (Subsystem)` as a
+child of `Main`: the Source filter shows one expandable `Main` entry, selecting it
+selects every subsystem, and individual subsystems can still be selected. Nested
+parentheses are allowed - `Cardiovascular System (Vasculitis conditions (Vasculitides))`
+groups under `Cardiovascular System`. A name that is itself a prefix of other names
+stays a main (`Reproductive (Female)`), and names without parentheses are shown as-is.
+Use the exact same `Main` string for every subsystem, and do not use parentheses for
+anything else in `name`, or the app will read it as a subsystem.
+
 ### `Refs` — optional
 
 Per-question references, used by the explanation panel.
