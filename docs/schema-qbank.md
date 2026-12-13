@@ -1,13 +1,8 @@
 # Question Bank Schema
 
-The adapter value for every question bank shipped as a resource is `qbank`
-(and `type` is `qbank`). One adapter serves every vendor — the per-vendor
-UWorld / AMBOSS / NBME classes were removed in v0.13.1. The packaged
-manifest decides routing, so the resource does not need a special vendor name.
-
-Related docs: [Article Schema](schema-article.md) · [UpToDate Schema](schema-uptodate.md) ·
-[Lexi-Drugs Schema](schema-lexidocs.md) · [Flashcard Schema](schema-flashcard.md) ·
-[VisualDX Schema](schema-visualdx.md)
+The adapter value for every question bank is `qbank` (`type` is `qbank`).
+One adapter serves every vendor; the packaged manifest decides routing, so the
+resource needs no vendor-specific name.
 
 ## Folder layout
 

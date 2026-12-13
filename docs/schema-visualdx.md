@@ -4,8 +4,6 @@ VisualDX is a **library-type clinical workflow** resource (manifest `type: "libr
 
 Unlike other libraries, a VisualDX resource is a **folder of databases, JSON configs, and image assets**. The workflow drives focus → body location → lesion/questionnaire → differential → condition detail/search.
 
-Related docs: [Qbank Schema](schema-qbank.md) · [Article Schema](schema-article.md) · [Flashcard Schema](schema-flashcard.md)
-
 ## Folder layout
 
 ```

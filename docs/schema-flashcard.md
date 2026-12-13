@@ -5,9 +5,6 @@ qbank-format SQLite database, with `type: "flashcard"` and
 `adapter: "flashcard"` in the manifest. There is no separate flashcard
 format.
 
-Related docs: [Qbank Schema](schema-qbank.md) · [Article Schema](schema-article.md) ·
-[UpToDate Schema](schema-uptodate.md) · [Lexi-Drugs Schema](schema-lexidocs.md)
-
 ## Folder layout
 
 ```

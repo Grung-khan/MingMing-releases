@@ -4,9 +4,6 @@ The adapter value for the UpToDate library is `uptodate` (and `type` is
 `library`). Same data family as the [Article Schema](schema-article.md)
 with a small set of extras that the UpToDate UI mode reads.
 
-Related docs: [Qbank Schema](schema-qbank.md) · [Article Schema](schema-article.md) ·
-[Lexi-Drugs Schema](schema-lexidocs.md) · [Flashcard Schema](schema-flashcard.md)
-
 ## Folder layout
 
 ```

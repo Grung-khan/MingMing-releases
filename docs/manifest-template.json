@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 1,
+  "resourceId": "example-qbank",
+  "displayName": "Example Medical QBank",
+  "description": "Example question bank package",
+  "type": "qbank",
+  "publisher": "Example Publisher",
+  "adapter": "qbank",
+  "version": "1.0",
+  "packagedAt": "2026-01-01T00:00:00+00:00",
+  "sizeBytes": 1000000,
+  "icon": "icon.png",
+  "tags": [
+    "USMLE",
+    "QBank"
+  ],
+  "primaryDb": "example-qbank.db",
+  "files": [
+    "media/",
+    "example-qbank.db",
+    "example-qbank.db-shm",
+    "example-qbank.db-wal"
+  ],
+  "searchDb": null,
+  "metaScheme": {}
+}

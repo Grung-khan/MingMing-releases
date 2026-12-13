@@ -4,9 +4,6 @@ The adapter value for every article-style library is `article`
 (and `type` is `library`). This covers the UWorld Notes / AMBOSS-style
 libraries and any package that ships a `Docs` + `TOC` pair.
 
-Related docs: [Qbank Schema](schema-qbank.md) · [UpToDate Schema](schema-uptodate.md) ·
-[Lexi-Drugs Schema](schema-lexidocs.md) · [Flashcard Schema](schema-flashcard.md)
-
 ## Folder layout
 
 ```

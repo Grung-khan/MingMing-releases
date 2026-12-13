@@ -1,243 +1,175 @@
 # MingMing
 
-Your all-in-one study companion for medical exam preparation.
+Free, offline-first medical study app.
 
-[![Join Community](https://img.shields.io/badge/Join-Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mingming_khan)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mingmingapp)
+[Code](https://github.com/Grung-khan/MingMing) · [Releases](https://github.com/Grung-khan/MingMing-releases/releases) · [PWA](https://grung-khan.github.io/MingMing-pwa/) · [Telegram](https://t.me/mingming_khan)
+
+<a href="https://buymeacoffee.com/mingmingapp"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="28"></a>
 
 ## About
 
-MingMing is a free, offline-first app designed for students of **all medical and health sciences** fields — whether you're preparing for **MBBS**, **BDS**, **USMLE Step 1 / Step 2 / Step 3**, **MD**, **PLAB**, **UKMLA**, **AMC**, **SMLE**, or studying **Pharmacy**, **Medical Technician**, or any allied health profession.
+MingMing is a free, offline-first study app for medical and health-science students: **MBBS, BDS, USMLE Step 1/2/3, MD, PLAB, UKMLA, AMC, SMLE, Pharmacy, Medical Technician** and allied health.
 
-MingMing reads commonly-distributed unencrypted qbank databases in a standard SQLite folder structure. You provide the databases — MingMing provides the study experience.
-
-**MingMing runs entirely on your device.** All your data stays local — no account, no cloud, no tracking. Internet is only used for optional AI features (Gemini, with your own free API key) and the startup check for app updates (you can skip it for the rest of the day).
+It reads unencrypted SQLite databases that you provide: qbanks, libraries and flashcards. Everything runs on your device: no account, no cloud, no tracking. The only network use is optional AI (Gemini, with your own key) and the startup update check.
 
 ## Features
 
-### 📚 Content & Resources
-- Supports importing qbank databases in the standard unencrypted SQLite format (`.db` / `.sqlite` / `.sqlite3` / `.bin` files)
-- Also supports library databases (article/notes and reference content with table of contents and search, plus clinical workflows such as VisualDX)
-- Also supports flashcard databases (qbank-schema databases with `type: "flashcard"` in the manifest)
-- See the [Manifest](#manifestjson-and-iconpng) section and the [Schema Docs](docs/) folder for the expected folder structure and table definitions
+**Content**
+- Import qbank, library and flashcard databases (`.db` / `.sqlite` / `.sqlite3` / `.bin`, or a ZIP).
+- Libraries: article readers, reference content, and clinical workflows such as VisualDX.
+- [Schema docs](docs/) and the [manifest template](docs/manifest-template.json).
 
-### 🎨 Beautiful, Polished UI
-- Clean, intuitive interface
-- 4 app themes: **Light**, **Dark**, **Surgical Scrub**, **Champion Gold**
-- Session page colors (reading backgrounds) in **MingMing** and **NBME** modes: **App theme**, **Paper**, **Soft gray**, **Dark**, **Sepia**, **Sage**, **Warm cream**, **Solarized light**, **OLED black**, **Dark sepia**, **Dark sage**
+**Reading & notes**
+- **Notebook:** notes with topics, subtopics and tags, readable in the article reader.
+- **Highlights** in several colours with a configurable toolbar.
+- **Keyboard cursor** for mouse-free reading and selecting.
+- **Content fonts:** import your own `.woff2` / `.woff` / `.ttf` / `.otf`.
+- **Page colours** plus 4 app themes: Light, Dark, Surgical Scrub, Champion Gold.
 
-### 🛠️ Customizable Study Sessions
-- Build a personalized session by **discipline**, **system**, and **topic**
-- Choose between **Study Mode** or **Exam Mode**
-- Option to **include previously incorrect questions**
-- **Flag** any question for later review
-- **Resume** unfinished sessions
+**Study**
+- Sessions by discipline, system and topic; Study or Exam mode; include previously incorrect questions; flag; resume.
+- Three session styles: MingMing, NBME, Amboss.
+- Built-in timer per block.
 
-### 🖥️ Session Interface Styles
-- Choose from **NBME-style**, **Amboss-style**, or the default **MingMing** session interface
-- Unique, intuitive default **MingMing style**
-- Create **simulation sessions** for compatible qbank formats
+**AI**
+- AI walkthroughs and question-aware chat (Gemini, your own key).
 
-### ✏️ During a Session
-- **Highlight text** with various colors
-- **Create custom flashcards** from within a session
-- **Write to notebook** from within a session
-- Open related topics in the **library** directly from the session
-- Built-in **timer** tracks time per block
+**Progress**
+- Per-qbank progress, discipline reports, predicted score, filters and search.
 
-### 🤖 AI Integration
-- **AI walkthroughs** for any question
-- **Chat with AI** in the context of the question you just answered
-
-### 📊 Progress & Analytics
-- Track your **progress** in each Qbank
-- **Detailed reports** on performance by discipline
-- **Predict your exam score** (equated percent correct) based on your performance
-- Apply **filters and search** through any Qbank
-
-### 💾 Backup & Cross-Platform
-- **Export your settings** as a JSON backup file
-- **Import settings** on any device — works cross-platform
+**Backup**
+- Export/import a JSON backup across platforms.
 
 ## Screenshots
 
-### Windows
+### Desktop / wide
 
-<img src="screenshots/pc/Screenshot%202026-06-18%20224038.png" width="150"> <img src="screenshots/pc/Screenshot%202026-06-18%20224143.png" width="150"> <img src="screenshots/pc/Screenshot%202026-06-18%20224224.png" width="150"> <img src="screenshots/pc/Screenshot%202026-06-18%20224308.png" width="150"> <img src="screenshots/pc/Screenshot%202026-06-18%20224331.png" width="150">
+<img src="screenshots/wide/homescreen.png" alt="Home screen" width="280"> <img src="screenshots/wide/qbanks.png" alt="Qbanks tab" width="280"> <img src="screenshots/wide/library-article.png" alt="Library viewer" width="280"> <img src="screenshots/wide/library-lexi.png" alt="Lexi-Drugs library" width="280"> <img src="screenshots/wide/uptodate.png" alt="UpToDate library" width="280">
 
-### Android
+### Tablet / narrow
 
-<img src="screenshots/android/IMG-20260608-WA0034.jpg" width="150"> <img src="screenshots/android/IMG-20260608-WA0035.jpg" width="150"> <img src="screenshots/android/IMG-20260608-WA0045.jpg" width="150"> <img src="screenshots/android/IMG-20260608-WA0046.jpg" width="150">
+<img src="screenshots/narrow/mingming-screen.png" alt="MingMing session" width="180"> <img src="screenshots/narrow/nbme-session.png" alt="NBME session" width="180"> <img src="screenshots/narrow/settings-1.png" alt="Settings" width="180"> <img src="screenshots/narrow/settings-2.png" alt="Settings" width="180">
 
-<img src="screenshots/android/IMG-20260617-WA0030.jpg" width="150"> <img src="screenshots/android/IMG-20260617-WA0032.jpg" width="150"> <img src="screenshots/android/IMG-20260617-WA0035.jpg" width="150"> <img src="screenshots/android/IMG-20260617-WA0037.jpg" width="150">
+More in the [screenshots folder](screenshots/).
 
 ## Download
 
-Go to [**Releases**](https://github.com/Grung-khan/MingMing-releases/releases) to download the latest version.
+Go to [**Releases**](https://github.com/Grung-khan/MingMing-releases/releases) for the latest version.
 
 | Platform | File | Notes |
 |---|---|---|
-| 🪟 **Windows** | `MingMing Setup X.Y.Z.exe` | Run installer, follow prompts |
-| 🤖 **Android** | `MingMing-X.Y.Z.apk` | Enable "Install from unknown sources" if needed |
-| 🐧 **Linux (Debian/Ubuntu)** | `MingMing_X.Y.Z_amd64.deb` | `sudo dpkg -i MingMing_X.Y.Z_amd64.deb` |
-| 🐧 **Linux (Fedora/RHEL/openSUSE)** | `MingMing-X.Y.Z-1.x86_64.rpm` | `sudo rpm -i MingMing-X.Y.Z-1.x86_64.rpm` (or `sudo dnf install ./MingMing-X.Y.Z-1.x86_64.rpm`) |
-| 🌐 **PWA (iOS / iPadOS / macOS / any browser)** | [Open PWA](https://grung-khan.github.io/MingMing-pwa/) | Installable web app. On iOS/iPadOS: Safari → Share → **Add to Home Screen**. On desktop Chrome/Edge: install icon. No native iOS/macOS app required. |
+| 🪟 Windows | `MingMing_X.Y.Z_x64-setup.exe` | Run installer, follow prompts |
+| 🤖 Android | `MingMing-X.Y.Z.apk` | Enable "Install from unknown sources" if needed |
+| 🐧 Linux (Debian/Ubuntu) | `MingMing_X.Y.Z_amd64.deb` | `sudo dpkg -i MingMing_X.Y.Z_amd64.deb` |
+| 🐧 Linux (Fedora/RHEL/openSUSE) | `MingMing-X.Y.Z-1.x86_64.rpm` | `sudo rpm -i MingMing-X.Y.Z-1.x86_64.rpm` (or `sudo dnf install ./MingMing-X.Y.Z-1.x86_64.rpm`) |
+| 🌐 PWA (iPhone / iPad / Mac / any browser) | [Open PWA](https://grung-khan.github.io/MingMing-pwa/) | The only option for iOS/iPadOS users (there is no native iOS app). Open in Safari → Share → **Add to Home Screen**. On macOS/desktop Chrome or Edge, use the install icon. |
 
-> **PWA:** runs in browser with local browser storage (BYO DB import). Best on modern browsers (Safari 16.4+, current Chrome/Edge/Firefox). For large DBs, native desktop apps are recommended.
+> **PWA:** an installable web app aimed at iPhone, iPad and Mac users, running in the browser with local browser storage (BYO database import). Best on Safari 16.4+, current Chrome/Edge/Firefox. Prefer the native apps for large databases.
 
 ## How to Use
 
 https://github.com/user-attachments/assets/907f9b20-f454-4a28-9bff-c939d8ebbc78
 
-### Step 1: Install the App
+### 1. Install
 
-- 🪟 **Windows:** Run `MingMing Setup X.Y.Z.exe` and follow the installer prompts.
-- 🤖 **Android:** Open the `.apk` file. If prompted, enable "Install from unknown sources" in your device settings.
-- 🐧 **Linux (Debian/Ubuntu):** `sudo dpkg -i MingMing_X.Y.Z_amd64.deb`
-- 🐧 **Linux (Fedora/RHEL/openSUSE):** `sudo rpm -i MingMing-X.Y.Z-1.x86_64.rpm` (or `sudo dnf install ./MingMing-X.Y.Z-1.x86_64.rpm`)
-- 🌐 **PWA (iOS/iPadOS/macOS/Browser):** open [MingMing PWA](https://grung-khan.github.io/MingMing-pwa/). On iOS/iPadOS use Safari → Share → **Add to Home Screen**. On desktop Chrome/Edge use the install icon. Then import your database ZIP from within the app (stored in browser storage).
+- 🪟 **Windows:** run `MingMing_X.Y.Z_x64-setup.exe`.
+- 🤖 **Android:** open the `.apk`; allow installs from unknown sources if prompted.
+- 🐧 **Linux:** `sudo dpkg -i MingMing_X.Y.Z_amd64.deb` or `sudo rpm -i MingMing-X.Y.Z-1.x86_64.rpm`.
+- 🌐 **PWA:** open the [PWA](https://grung-khan.github.io/MingMing-pwa/), install it (Safari → Share → **Add to Home Screen** on iOS; install icon on Chrome/Edge), then import a database ZIP inside the app.
 
-### Step 2: Import Resources (Qbanks/Libraries/Flashcards)
+### 2. Import Resources (Qbanks / Libraries / Flashcards)
 
-MingMing does not come with databases pre-loaded. You need to import them:
+MingMing ships no databases. Import your own:
 
-1. Obtain a database ZIP file that you have the right to use.
-2. Open MingMing and use the **Import** option.
-3. Select the downloaded ZIP file.
-4. Wait for the import to finish.
-5. Navigate to the appropriate tab (Qbanks, Libraries, or Flashcards) to access your resource.
+1. Obtain a database ZIP you have the right to use.
+2. Open MingMing → **Import**.
+3. Pick the ZIP and wait for the import to finish.
+4. Open the Qbanks, Libraries or Flashcards tab.
 
-**ZIP Structure Requirement:** Your ZIP must contain one main folder at the top level with the files inside it. Avoid ZIPs with loose files at the top level.
+**ZIP structure:** one top-level folder containing everything; no loose files at the top. A `manifest.json` (display name, description, publisher, version, tags) and `icon.png` are strongly recommended. Without them the resource still imports, but gets a generic name and no attribution.
 
-**Strongly recommended:** the folder should also contain a `manifest.json` (source of truth for the resource's display name, description, publisher, version and tags) and an `icon.png`. Both are optional; without them the resource still imports, but it is shown with a generic name and no attribution.
+### 3. Manage Resources Manually (Optional)
 
-### Step 3: Manage Resources Manually (Optional)
-
-If you prefer to add or remove resources manually:
-
-**Windows:**
+**Windows**
 ```
 C:\Users\{your-username}\AppData\Roaming\MingMing\local-databases\
 ```
-
-**Linux:**
+**Linux**
 ```
 /home/{your-username}/.local/share/MingMing/local-databases/
 ```
+**Android**
 
-**Android:**
+`Android/data/` is not directly accessible on most phones:
+1. Connect the phone to a PC by USB and choose **File Transfer**.
+2. Open `Internal Storage/Android/data/com.mingming.app/files/local-databases/`.
+3. Paste unzipped resource folders, or delete ones you no longer need.
+4. In MingMing, tap **Refresh Databases** in Settings.
 
-The `Android/data/` folder cannot be accessed directly on most phones. You'll need to:
+**PWA (browser / iOS / iPadOS / macOS)**
 
-1. Connect your phone to a PC via USB cable.
-2. On your phone, select "File Transfer" mode when prompted.
-3. Navigate to `Internal Storage/Android/data/com.mingming.app/files/local-databases/` on your PC.
-4. Paste unzipped resource folders into this directory, or delete ones you no longer need.
-5. Open MingMing and tap **"Refresh Databases"** in User Settings.
-
-**PWA (Browser / iOS / iPadOS / macOS):**
-
-Databases you import are stored in browser-managed storage (OPFS/IndexedDB). Use **Export / Import** (User Settings) to back up or move data. Browser storage can be evicted under storage pressure — keep backups of important progress.
+Imported databases live in browser storage (OPFS/IndexedDB). Use **Export / Import** in Settings to move or back them up; browser storage can be evicted under pressure.
 
 ## Manifest.json and icon.png
 
-Packages ship inside a single top-level folder, and the folder should carry a `manifest.json` alongside the database. The manifest is the source of truth for what the resource shows up as in the app — display name, description, publisher, version, tags, icon and routing. An `icon.png` (the publisher/vendor logo) is shown on the resource's card.
+A resource is one top-level folder with a `manifest.json` (source of truth for name, description, publisher, version, tags, icon and routing) and usually an `icon.png`. Both are optional: without a manifest the legacy name-sniffing fallback applies, with a generic name and no attribution.
 
-Both files are optional. Without a manifest, the resource still imports via the legacy name-sniffing fallback, but it is shown with a generic name and no attribution.
+Copy the [manifest template](docs/manifest-template.json) and edit it.
 
-**A typical manifest:**
-
-```json
-{
-  "manifestVersion": 1,
-  "resourceId": "my-qbank",
-  "displayName": "UWorld Step 2 CK 2025",
-  "description": "UWorld Step 2 CK question bank, 2025 edition",
-  "type": "qbank",
-  "publisher": "UWorld",
-  "adapter": "qbank",
-  "version": "2025",
-  "packagedAt": "2026-10-20T12:48:29+00:00",
-  "sizeBytes": 677223085,
-  "icon": "icon.png",
-  "tags": [
-    "USMLE",
-    "Step 2 CK",
-    "QBank"
-  ],
-  "primaryDb": "my-qbank.db",
-  "files": [
-    "media/",
-    "my-qbank.db",
-    "my-qbank.db-shm",
-    "my-qbank.db-wal"
-  ],
-  "searchDb": null,
-  "metaScheme": {}
-}
-```
-
-**Manifest rules:**
-
-- `manifestVersion` must be `1`
-- `resourceId` must equal the folder name (canonical compare: case-insensitive, letters and digits only)
-- `primaryDb` must name a file that actually exists in the folder
-- `type` is `qbank`, `library`, or `flashcard`; `adapter` is one of `qbank`, `article`, `uptodate`, `lexi-drugs`, `visualdx`, `flashcard`, `access-medicine` — pair it via the table below
-- `publisher` is the one attribution field (replaces company/author)
-- `files` lists every file/folder in the package (rough edge cases like `__MACOSX` are still skipped on import)
-
-**Type ↔ adapter pairings:**
+**Manifest rules**
+- `manifestVersion` must be `1`.
+- `resourceId` must equal the folder name (compared case-insensitively, letters and digits only).
+- `primaryDb` must name a file that exists in the folder.
+- `type` is `qbank`, `library` or `flashcard`; pair it with a valid `adapter` (see below).
+- `publisher` is the single attribution field.
+- `files` lists every file/folder in the package (`__MACOSX` and similar are skipped on import).
 
 | `type` | valid `adapter` values |
 |---|---|
 | `qbank` | `qbank` |
-| `library` | `article`, `uptodate`, `lexi-drugs` (also `visualdx`, `access-medicine`) |
+| `library` | `article`, `uptodate`, `lexi-drugs`, `visualdx`, `access-medicine` |
 | `flashcard` | `flashcard` |
 
-**Folder structure:**
-
+**Folder structure**
 ```
 local-databases/
   my-qbank/                 # folder name = resourceId
-    manifest.json            # required for attribution (recommended)
-    icon.png                 # optional — publisher logo shown on the resource card
-    my-qbank.db              # primary database (.db, .sqlite, .sqlite3, or .bin)
-    media/                   # optional, images referenced by the content
-    my-qbank.db-shm          # optional SQLite journal files
+    manifest.json           # recommended
+    icon.png                # optional publisher logo
+    my-qbank.db             # primary database
+    media/                  # optional images referenced by the content
+    my-qbank.db-shm         # optional SQLite journal files
     my-qbank.db-wal
 ```
-
-**Rules:**
-- Folder name should match the resource id exactly
-- The primary DB file must be `.db`, `.sqlite`, `.sqlite3`, or `.bin`
-- Files ending in `-wal` or `-shm` are SQLite journal files (kept alongside the DB)
-- Files matching `search`, `fts`, or `index` patterns are excluded from primary file selection
-
----
+- The primary DB must be `.db`, `.sqlite`, `.sqlite3` or `.bin`.
+- `-wal` / `-shm` files are kept alongside the DB.
+- Files matching `search`, `fts` or `index` are excluded from primary-file selection.
 
 ## Database Schema
 
-MingMing supports three resource types: **qbanks**, **libraries**, and **flashcards**. Each is a folder inside `local-databases/` carrying its manifest and primary database.
+MingMing supports **qbanks**, **libraries** and **flashcards**: each is a folder in `local-databases/` with a manifest and a primary database.
 
-The schema documentation is split by resource format / adapter. Pick the one you need:
-
-- [Question Bank Schema](docs/schema-qbank.md) — the `qbank` adapter (Questions, Answers, Subjects, Systems, Refs, Search; linked question sets via `parentQId`/`questionType`)
-- [Article Library Schema](docs/schema-article.md) — the `article` adapter (Docs, TOC, Search — UWorld Notes / AMBOSS-style libraries)
-- [UpToDate Library Schema](docs/schema-uptodate.md) — the `uptodate` adapter (Docs, TOC + `audience`, Search, Graphics)
-- [Lexi-Drugs Schema](docs/schema-lexidocs.md) — the `lexi-drugs` adapter (document, chapter, field, view, viewfield, indexitem, media)
-- [VisualDX Schema](docs/schema-visualdx.md) — the `visualdx` library workflow (diagnostic databases + module/body-location configs + icon/image assets)
-- [Flashcard Schema](docs/schema-flashcard.md) — the `flashcard` adapter (qbank-schema database with `type: "flashcard"`)
+- [Question Bank Schema](docs/schema-qbank.md): `qbank` adapter (Questions, Answers, Subjects, Systems, Refs, Search; linked sets via `parentQId`/`questionType`)
+- [Article Library Schema](docs/schema-article.md): `article` adapter (Docs, TOC, Search)
+- [UpToDate Library Schema](docs/schema-uptodate.md): `uptodate` adapter (Docs, TOC + `audience`, Search, Graphics)
+- [Lexi-Drugs Schema](docs/schema-lexidocs.md): `lexi-drugs` adapter (document, chapter, field, view, viewfield, indexitem, media)
+- [VisualDX Schema](docs/schema-visualdx.md): `visualdx` workflow (diagnostic databases + module/body-location configs + assets)
+- [Flashcard Schema](docs/schema-flashcard.md): `flashcard` adapter (qbank-schema database with `type: "flashcard"`)
 
 ## Getting Help
 
-- **Community Group:** [t.me/mingming_khan](https://t.me/mingming_khan) — Join for updates, discussion, and support. This is a community-run group. MingMing is not affiliated with or endorsed by any qbank provider. Please verify the authenticity and legality of any resources shared by third parties.
-- **Support the Project:** If MingMing has helped you, consider <a href="https://buymeacoffee.com/mingmingapp"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="18" style="vertical-align:middle"></a> to keep the project going.
-- **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/Grung-khan/MingMing-releases/issues)
+- **Community:** [t.me/mingming_khan](https://t.me/mingming_khan) for updates, discussion and support. Community-run; MingMing is not affiliated with or endorsed by any qbank provider. Verify the authenticity and legality of third-party resources.
+- **Support the project:** <a href="https://buymeacoffee.com/mingmingapp"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="24"></a>
+- **Bugs & requests:** [Open an Issue](https://github.com/Grung-khan/MingMing-releases/issues).
 
 ## License
 
-MingMing is free software. It does not ship with, distribute, or provide access to any third-party copyrighted qbank content. All database files must be obtained and used in compliance with applicable laws and the terms of their respective owners. MingMing does not grant any rights to use third-party content.
+MingMing is free software licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. The source code and license text are at [Grung-khan/MingMing](https://github.com/Grung-khan/MingMing).
+
+
+MingMing does not ship with, distribute, or provide access to any third-party copyrighted qbank content. All database files must be obtained and used in compliance with applicable laws and the terms of their respective owners. MingMing does not grant any rights to use third-party content.
 
 The use of trademarked names (uWorld, Amboss, NBME, USMLE-Rx, Mehlman, etc.) describes the interface style a screen resembles, or names internal functions in the code. It does not imply affiliation, endorsement, or association with any qbank provider, nor compatibility with their database formats: MingMing defines its own schema, and imported resources must follow it. Names may be changed if a rights holder requires it.
 
-You are solely responsible for ensuring that any databases you import were obtained legally and that your use of them complies with applicable terms of service and copyright law.
+
+You are solely responsible for ensuring that any databases you import were obtained legally and that your use complies with applicable terms of service and copyright law.

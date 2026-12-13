@@ -4,9 +4,6 @@ The adapter value for a Lexi-style drug reference is `lexi-drugs`
 (and `type` is `library`). This is nothing like the `Docs`/`TOC` family —
 it is Lexicomp's own schema, and it cannot be mapped onto it.
 
-Related docs: [Qbank Schema](schema-qbank.md) · [Article Schema](schema-article.md) ·
-[UpToDate Schema](schema-uptodate.md) · [Flashcard Schema](schema-flashcard.md)
-
 ## Folder layout
 
 ```
