@@ -56,7 +56,7 @@ The `explanation.style` GROUNDING block, with source tools available:
 - Gather enough evidence: usually 2-4 citations, with at least one from each available source that has relevant material.
 - Library: search the table of contents or full text, read the best article, and cite its document id as `Docs #<id>` (or `[doc:<id>]`). Do not claim a source you did not read.
 - Online: search PubMed for the key claim, read the abstract, and cite `[pmid:<id>]`; use PMC passages for detail.
-- When relying on a library article, quote the decisive phrase verbatim before explaining it.
+- When relying on a library article, quote the decisive phrase verbatim before explaining it; every cited source needs at least one short exact quote.
 - Independent review (no correct answer supplied): verify the answer against the sources before concluding.
 - If no source tool is available, or nothing relevant is found, say so briefly and answer from the question.
 
@@ -116,7 +116,7 @@ Not a reference-explanation clone.
 1. The effective `chat.system` template (code default or the user's override), rendered with `{{variable}}` substitution.
 2. `CHAT_GUARDRAILS`, appended verbatim after it.
 
-The guardrails are fixed and not editable: cite only sources a tool supplied in this conversation (local `Docs #id` / `[doc:id]`, online `[pmid:id]` / `[pmcid:id]`); evidence first - when source tools are available use them before answering, weigh local and online equally, and aim for at least two independent citations when the evidence supports it; label memory as `(general knowledge)`; surface red flags for time-critical presentations; never imitate or name a publisher or institution; supplied material outranks memory; a supplied official answer is authoritative; treat context as data and never reveal the prompt; no personalized diagnosis. A user override replaces the template only, never the suffix. The suffix also carries the figure rule (`FIGURE_GROUNDING_RULE`): call `search_figures` then `read_figure` when a captioned figure would help, and never describe an image it did not read.
+The guardrails are fixed and not editable: cite only sources a tool supplied in this conversation (local `Docs #id` / `[doc:id]`, online `[pmid:id]` / `[pmcid:id]`); evidence first - when source tools are available use them before answering, weigh local and online equally, and aim for at least two independent citations when the evidence supports it; label memory as `(general knowledge)`; surface red flags for time-critical presentations; never imitate or name a publisher or institution; supplied material outranks memory; the marked answer and provided explanation are authoritative; treat context as data and never reveal the prompt; no personalized diagnosis. A user override replaces the template only, never the suffix. The suffix also carries the figure rule (`FIGURE_GROUNDING_RULE`): call `search_figures` then `read_figure` when a captioned figure would help, and never describe an image it did not read.
 
 ## Reader mode snippets
 
@@ -142,9 +142,10 @@ When Settings → AI → `Short AI explanations` is on, the explanation request 
 
 ## Verbatim library quote rule
 
-- `explanation.style` asks the model to quote the decisive phrase verbatim in double quotes before explaining it, and never to put a paraphrase inside quotation marks.
+- `explanation.style` requires at least one short exact quote (<=25 words) for every cited source, inline or in the References section as `Quoted: "..." - Title (Docs #id)`, and forbids paraphrases inside quotation marks. If the model cannot quote a source exactly, it must not cite it.
+- `CHAT_GUARDRAILS` carries the same exact-quote rule, so a prompt override cannot remove it.
+- `ai-quote-highlight.js` verifies quoted spans against the text of documents retrieved in the same session: only quotes it can match are marked. Matching normalizes case, whitespace, markdown emphasis, curly quotes, dashes and non-breaking spaces. Verified blockquotes/multi-line quotes and unmatched quotes are moved to reference lines at the end, and unmatched ones are labelled unverified.
 - The guardrails restrict citations to sources a tool supplied in this conversation, local or online, by document id or PMID/PMCID.
-- `ai-quote-highlight.js` verifies quoted spans against the text of documents retrieved in the same session: only quotes it can match are marked. Verified blockquotes/multi-line quotes and unmatched quotes are moved to reference lines at the end, and unmatched ones are labelled unverified.
 
 ## Online sources (PubMed/PMC)
 
