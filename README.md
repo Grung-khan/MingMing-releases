@@ -129,6 +129,7 @@ Copy the [manifest template](docs/manifest-template.json) and edit it.
 | `qbank` | `qbank` |
 | `library` | `article`, `uptodate`, `lexi-drugs`, `visualdx`, `access-medicine` |
 | `flashcard` | `flashcard` |
+| `ccs` | `ccs` |
 
 **Folder structure**
 ```
@@ -147,7 +148,7 @@ local-databases/
 
 ## Database Schema
 
-MingMing supports **qbanks**, **libraries** and **flashcards**: each is a folder in `local-databases/` with a manifest and a primary database.
+MingMing supports **qbanks**, **libraries**, **flashcards** and **CCS case banks**: each is a folder in `local-databases/` with a manifest and a primary database.
 
 - [Question Bank Schema](docs/schema-qbank.md): `qbank` adapter (Questions, Answers, Subjects, Systems, Refs, Search; linked sets via `parentQId`/`questionType`)
 - [Article Library Schema](docs/schema-article.md): `article` adapter (Docs, TOC, Search)
@@ -155,6 +156,7 @@ MingMing supports **qbanks**, **libraries** and **flashcards**: each is a folder
 - [Lexi-Drugs Schema](docs/schema-lexidocs.md): `lexi-drugs` adapter (document, chapter, field, view, viewfield, indexitem, media)
 - [VisualDX Schema](docs/schema-visualdx.md): `visualdx` workflow (diagnostic databases + module/body-location configs + assets)
 - [Flashcard Schema](docs/schema-flashcard.md): `flashcard` adapter (qbank-schema database with `type: "flashcard"`)
+- [CCS Case Bank Schema](docs/schema-ccs.md): `ccs` adapter (single-file case bank: Meta, Cases, Orders, optional CasesFts)
 
 ## Getting Help
 
